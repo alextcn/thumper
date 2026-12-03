@@ -1,0 +1,5 @@
+build/
+.DS_Store
+
+# Installed copy of the Stageshow skill; skills-lock.json records the version
+.claude/skills/

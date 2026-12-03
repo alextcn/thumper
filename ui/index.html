@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thumper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" data-phase="idle">
+    <button class="close" type="button" aria-label="Close" tabindex="-1">
+      <!-- Lucide "x" -->
+      <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+
+    <div class="dial" data-empty>
+      <svg viewBox="0 0 128 128" aria-hidden="true">
+        <circle class="dial__track" cx="64" cy="64" r="58"/>
+        <circle class="dial__lap" cx="64" cy="64" r="58"/>
+        <circle class="dial__arc" cx="64" cy="64" r="58" pathLength="1" transform="rotate(-90 64 64)"/>
+      </svg>
+      <div class="dial__arm"><div class="dial__knob"></div></div>
+      <div class="dial__face">
+        <input class="time" type="text" inputmode="numeric" value="25:00" aria-label="Duration" spellcheck="false" autocomplete="off">
+        <div class="caption"></div>
+      </div>
+    </div>
+
+    <input class="task" type="text" placeholder="What are you working on?" aria-label="Task" maxlength="80" spellcheck="false" autocomplete="off">
+
+    <div class="actions">
+      <button class="btn btn--main" type="button" data-variant="primary">Start</button>
+      <button class="btn btn--side" type="button">Reset</button>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
